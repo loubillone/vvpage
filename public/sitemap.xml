@@ -191,6 +191,14 @@
     <loc>https://todoporargentina.com.ar/discursos/programa-pasantias-educativas-senado-2026</loc>
   </url>
 
+  <url>
+    <loc>https://todoporargentina.com.ar/discursos/homenaje-mama-antula-2026</loc>
+  </url>
+
+  <url>
+    <loc>https://todoporargentina.com.ar/discursos/encuentro-jovenes-cordoba-2026</loc>
+  </url>
+
   <!-- Provincias y visitas (fuente: src/data/visitasProvincias.jsx) -->
   <url>
     <loc>https://todoporargentina.com.ar/provincias/buenos-aires</loc>
@@ -298,6 +306,10 @@
 
   <url>
     <loc>https://todoporargentina.com.ar/provincias/cordoba/25-mayo-2024</loc>
+  </url>
+
+  <url>
+    <loc>https://todoporargentina.com.ar/provincias/cordoba/agenda-institucional-2026</loc>
   </url>
 
   <url>

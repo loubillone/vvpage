@@ -265,4 +265,12 @@ export const actividadesSectoriales = {
     entidades: ["Sociedad Rural de Venado Tuerto"],
     imagenPortada: "tpa-web/provincias/santa-fe/2026/venado-tuerto/santafe-expovenado-32.jpg",
   },
+  "mision-despegue-2026": {
+    nombre: "Misión Despegue: Pensar el futuro. Impulsar el desarrollo",
+    categoria: "encuentro",
+    sector: "multisectorial",
+    localidad: "Córdoba Capital",
+    provincia: "Córdoba",
+    entidades: ["Fundación Jorge A. Sábato", "Grupo Edisur"],
+  },
 };

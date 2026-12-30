@@ -5,9 +5,10 @@
 //
 // Convenciones (iguales a senadoTemas.jsx / visitasProvincias.jsx):
 // - fechaISO: fecha en formato "YYYY-MM" o "YYYY-MM-DD", según la precisión
-//   real disponible. Hoy hay 33 discursos: todos tienen precisión de mes,
-//   salvo Éxodo Jujeño 2024, XIII Fórum Nacional de Agronegocios 2024 y
-//   Programa de Pasantías Educativas 2026, que tienen fecha exacta.
+//   real disponible. Hoy hay 35 discursos: todos tienen precisión de mes,
+//   salvo Éxodo Jujeño 2024, XIII Fórum Nacional de Agronegocios 2024,
+//   Programa de Pasantías Educativas 2026, Homenaje a Mama Antula 2026 y
+//   Encuentro con jóvenes cordobeses 2026, que tienen fecha exacta.
 // - precisionFecha: "mes" o "dia", según fechaISO.
 // - fecha: representación legible en español (ej. "Abril de 2024"), pensada
 //   para mostrarse en pantalla. NO es la que usan VideoGrid.jsx/VideoModal.jsx
@@ -450,6 +451,28 @@ const discursos = [
     thumbnailPublicId:
       "tpa-web/discursos/pasantias-educativas-senado-2026_ddx4ax.webp",
     id: 7,
+  },
+  {
+    slug: "homenaje-mama-antula-2026",
+    titulo: "Homenaje a Mama Antula en el Congreso de la Nación",
+    fechaISO: "2026-11-24",
+    precisionFecha: "dia",
+    fecha: "Noviembre de 2026",
+    categoria: "Varios",
+    descripcion:
+      "Invitada por el diputado nacional Pablo Juliano, la vicepresidente Victoria Villarruel participó de la inauguración de la muestra fotográfica «Mama Antula y la Santa Casa de Ejercicios Espirituales San Ignacio de Loyola», de María Cecilia Gamondi. Durante su discurso, destacó el legado evangelizador y social de María Antonia de Paz y Figueroa, primera santa argentina, su compromiso con los más necesitados y la vigencia de su ejemplo como símbolo de unidad y concordia entre los argentinos.",
+    videoUrl: "https://youtu.be/0liLWSOLKBU",
+  },
+  {
+    slug: "encuentro-jovenes-cordoba-2026",
+    titulo: "Encuentro con jóvenes cordobeses",
+    fechaISO: "2026-12-16",
+    precisionFecha: "dia",
+    fecha: "Diciembre de 2026",
+    categoria: "Provincias",
+    descripcion:
+      "En el marco de su visita a la provincia de Córdoba, la vicepresidente Victoria Villarruel participó de un encuentro con jóvenes cordobeses, acompañada por la vicegobernadora Myrian Prunotto. Durante su intervención, compartió sus reflexiones sobre los desafíos de la Argentina, el futuro de las nuevas generaciones y la importancia de su participación en la construcción del país.",
+    videoUrl: "https://youtu.be/UfgwQVtpNw4",
   },
 ];
 

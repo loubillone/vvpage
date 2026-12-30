@@ -2263,6 +2263,311 @@ export const visitasProvincias = {
         ],
         lugar: "Cordoba Capital",
       },
+
+      {
+        titulo: "Agenda institucional y productiva en Córdoba",
+        slug: "agenda-institucional-2026",
+        fechaISO: "2026-12-16",
+        precisionFecha: "dia",
+        imagenPortada:
+          "tpa-web/provincias/cordoba/legislatura/cba-legislatura-11.jpg",
+        fecha: "Diciembre de 2026",
+        lugar: "Córdoba Capital y Monte Cristo",
+        actividades: [
+          {
+            titulo:
+              "Visita a la Legislatura y encuentro con veteranos de Malvinas",
+            descripcion: (
+              <>
+                <p>
+                  El 16 de diciembre de 2026, la vicepresidente de la Nación,{" "}
+                  <span className="vv-estilo-detalle">
+                    Victoria Villarruel, arribó a Córdoba
+                  </span>
+                  , donde fue recibida por la{" "}
+                  <span className="vv-estilo-detalle">
+                    vicegobernadora Myrian Prunotto
+                  </span>{" "}
+                  en el Aeropuerto Internacional Ingeniero Aeronáutico Ambrosio
+                  Taravella.
+                </p>
+
+                <p>
+                  La jornada comenzó con una{" "}
+                  <span className="vv-estilo-detalle">
+                    visita a la Legislatura de Córdoba
+                  </span>
+                  , donde ambas autoridades mantuvieron un encuentro
+                  institucional y posteriormente se reunieron con{" "}
+                  <span className="vv-estilo-detalle">
+                    veteranos de la Guerra de Malvinas
+                  </span>{" "}
+                  en la Sala de los Vicegobernadores.
+                </p>
+              </>
+            ),
+            imagenes: [
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-1.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-2.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-3.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-4.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-5.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-7.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-8.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-9.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-10.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-11.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-13.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-14.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-15.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-16.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-17.jpg",
+              "tpa-web/provincias/cordoba/legislatura/cba-legislatura-18.jpg",
+            ],
+          },
+          {
+            titulo: "Visita a Agroplant en Monte Cristo",
+            descripcion: (
+              <>
+                <p>
+                  La vicepresidente Victoria Villarruel, acompañada por la
+                  vicegobernadora Myrian Prunotto,{" "}
+                  <span className="vv-estilo-detalle">
+                    recorrió las instalaciones de Agroplant
+                  </span>
+                  , empresa ubicada en la localidad de{" "}
+                  <span className="vv-estilo-detalle">Monte Cristo</span>.
+                  Participaron de la visita el secretario de Agricultura
+                  provincial, Marcos Blanda; el intendente Daniel Haniewicz y el
+                  legislador departamental Juan José Blangino.
+                </p>
+
+                <p>
+                  La empresa se especializa en la{" "}
+                  <span className="vv-estilo-detalle">
+                    producción agrícola y de semillas de papa y ajo
+                  </span>
+                  , incorporando tecnologías como la{" "}
+                  <span className="vv-estilo-detalle">
+                    aeroponía y el cultivo de tejidos vegetales
+                  </span>
+                  . Cuenta también con un laboratorio dedicado a la sanidad
+                  vegetal, el diagnóstico y el asesoramiento técnico al sector
+                  agropecuario.
+                </p>
+
+                <p>
+                  Durante su visita a la localidad, Villarruel recibió el
+                  decreto municipal que la declaró{" "}
+                  <span className="vv-estilo-detalle">
+                    Huésped de Honor de Monte Cristo
+                  </span>
+                  .
+                </p>
+              </>
+            ),
+            imagenes: [
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-1.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-2.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-3.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-4.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-6.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-7.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-8.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-9.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-10.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-11.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-12.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-13.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-15.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-16.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-17.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-18.jpg",
+              "tpa-web/provincias/cordoba/agroplant/cba-agroplant-19.jpg",
+            ],
+            establecimientosVisitados: ["agroplant"],
+          },
+          {
+            titulo: "Encuentro empresarial «Misión Despegue»",
+            descripcion: (
+              <>
+                <p>
+                  La vicepresidente Victoria Villarruel participó del encuentro{" "}
+                  <span className="vv-estilo-detalle">
+                    «Misión Despegue: Pensar el futuro. Impulsar el desarrollo»
+                  </span>
+                  , organizado por la{" "}
+                  <span className="vv-estilo-detalle">
+                    Fundación Jorge A. Sábato y el Grupo Edisur
+                  </span>{" "}
+                  en Manantiales, ciudad de Córdoba.
+                </p>
+
+                <p>
+                  Acompañada por la vicegobernadora Myrian Prunotto, fue
+                  recibida por{" "}
+                  <span className="vv-estilo-detalle">Martín Puig</span>,
+                  presidente de la fundación, y{" "}
+                  <span className="vv-estilo-detalle">Horacio Parga</span>,
+                  titular del Grupo Edisur. La actividad reunió a{" "}
+                  <span className="vv-estilo-detalle">
+                    empresarios, representantes de pymes, universidades
+                  </span>{" "}
+                  y referentes de distintos sectores de la sociedad cordobesa.
+                </p>
+
+                <p>
+                  Durante su intervención, Villarruel destacó las{" "}
+                  <span className="vv-estilo-detalle">
+                    capacidades productivas, científicas y educativas de Córdoba
+                  </span>{" "}
+                  y la importancia del desarrollo federal:
+                </p>
+                <blockquote className="cita">
+                  “La grandeza de una nación no se construye únicamente desde
+                  sus grandes ciudades, sino desde cada pueblo, cada comunidad y
+                  cada rincón del territorio”.
+                </blockquote>
+
+                <p>
+                  El encuentro incluyó un espacio de intercambio con los
+                  asistentes, moderado por la periodista Yanina Soria.
+                </p>
+              </>
+            ),
+            imagenes: [
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-2.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-3.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-4.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-5.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-6.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-7.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-8.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-9.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-10.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-11.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-12.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-13.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-14.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-15.jpg",
+              "tpa-web/provincias/cordoba/pymes/cba-pymes-16.jpg",
+            ],
+            actividadesSectoriales: ["mision-despegue-2026"],
+          },
+          {
+            titulo: "Visita al Hospital de Urgencias Veterinarias Municipal",
+            descripcion: (
+              <>
+                <p>
+                  Durante la tarde, la vicepresidente Victoria Villarruel,
+                  acompañada por la vicegobernadora Myrian Prunotto, visitó el{" "}
+                  <span className="vv-estilo-detalle">
+                    Hospital de Urgencias Veterinarias Municipal
+                  </span>
+                  , ubicado en el barrio San Vicente de la ciudad de Córdoba,
+                  donde fue recibida por el{" "}
+                  <span className="vv-estilo-detalle">
+                    viceintendente Javier Pretto
+                  </span>
+                  .
+                </p>
+
+                <p>
+                  El establecimiento, inaugurado el{" "}
+                  <span className="vv-estilo-detalle">
+                    11 de diciembre de 2026
+                  </span>
+                  , brinda{" "}
+                  <span className="vv-estilo-detalle">
+                    atención veterinaria de urgencias las 24 horas, los 365 días
+                    del año
+                  </span>
+                  . Cuenta con consultorio, quirófano, laboratorio y áreas de
+                  internación diferenciadas para perros y gatos.
+                </p>
+
+                <p>
+                  Durante la recorrida, Villarruel conoció las instalaciones, su
+                  equipamiento y el funcionamiento del centro de atención
+                  animal.
+                </p>
+              </>
+            ),
+            imagenes: [
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-1.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-2.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-3.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-4.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-5.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-6.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-7.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-8.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-9.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-10.jpg",
+              "tpa-web/provincias/cordoba/hospital-veterinario/cba-hospital-vet-11.jpg",
+            ],
+          },
+          {
+            titulo: "Encuentro con jóvenes cordobeses",
+            descripcion: (
+              <>
+                <p>
+                  La jornada concluyó en el{" "}
+                  <span className="vv-estilo-detalle">complejo Capitalinas</span>
+                  , donde la vicepresidente Victoria Villarruel, junto a la
+                  vicegobernadora Myrian Prunotto, mantuvo un{" "}
+                  <span className="vv-estilo-detalle">
+                    encuentro con jóvenes cordobeses
+                  </span>
+                  .
+                </p>
+
+                <p>
+                  Durante la actividad, Villarruel escuchó sus{" "}
+                  <span className="vv-estilo-detalle">
+                    inquietudes, ideas y proyectos
+                  </span>
+                  , e intercambió perspectivas sobre los desafíos que enfrenta
+                  la Argentina y el{" "}
+                  <span className="vv-estilo-detalle">
+                    futuro de las nuevas generaciones
+                  </span>
+                  .
+                </p>
+
+                <p>
+                  Al finalizar su visita a la provincia, expresó en sus redes
+                  sociales:
+                </p>
+                <blockquote className="cita">
+                  “Todos espacios de intercambio que reflejan la importancia de
+                  escuchar a quienes producen, invierten y construyen el futuro.
+                  Seguimos trabajando por una Argentina verdaderamente federal,
+                  con diálogo y compromiso con cada provincia”.
+                </blockquote>
+              </>
+            ),
+            imagenes: [
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-1.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-2.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-3.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-4.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-5.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-6.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-7.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-8.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-9.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-10.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-11.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-12.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-13.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-14.jpg",
+              "tpa-web/provincias/cordoba/fundacion-sabato/cbu-encuentro-15.jpg",
+            ],
+            discursoSlug: "encuentro-jovenes-cordoba-2026",
+          },
+        ],
+      },
     ],
   },
 

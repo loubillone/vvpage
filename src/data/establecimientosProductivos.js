@@ -280,4 +280,13 @@ export const establecimientosProductivos = {
     provincia: "Río Negro",
     imagenPortada: "tpa-web/provincias/rio-negro/rionegro-bariloche-3.jpg",
   },
+  agroplant: {
+    nombre: "Agroplant",
+    rubro: "Producción de semillas y biotecnología vegetal",
+    tipo: "empresa",
+    sector: "produccion-primaria",
+    localidad: "Monte Cristo",
+    provincia: "Córdoba",
+    imagenPortada: "tpa-web/provincias/cordoba/agroplant/cba-agroplant-8.jpg",
+  },
 };
